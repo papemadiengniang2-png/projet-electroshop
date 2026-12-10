@@ -7,6 +7,66 @@
     <title>Electroshop</title>
     <style>
     /* Header */
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing:border-box ;
+    }
+    .entete{
+       
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 80px;
+        box-shadow: 0 2px 0 rgb(235, 231, 231);
+    }
+    .partielogo{
+      
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .logo{
+        width: 70px;
+        height: 70px;
+        border-radius: 15px;
+        background-color: black;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 20px;
+        font-weight: bold;
+        font-family: Arial;
+    }
+    .paragraphe{
+        font-size: 14px;
+        font-weight: 500;
+        color: grey;
+        font-family: Arial;
+    }
+.titrelogo{
+    font-family: Arial;
+
+}
+.menu{
+   display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.navlink{
+    text-decoration: none;
+    font-size: 18px;
+    font-family: arial;
+    color: black;
+}
+.boutton{
+    background-color: black;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 15px;
+    cursor: pointer;
+}
     /* Banniere */
     /* Categorie text */
     /* Categorie content */
@@ -25,6 +85,27 @@
 
     <!-- header -->
     <header>
+        <div class="entete">
+            <div class="partielogo">
+                <div class="logo">ES</div>
+                <div class="titrelogo">
+                    <h2>Electroshop <br>
+                        <span class="paragraphe"> électroménager fiable et accessible</span>
+
+                    </h2>
+                  
+                </div>
+
+            </div>
+            <div class="menu">
+                <a href="" class="navlink">Accueil</a>
+                <a href="" class="navlink">Catégories</a>
+                <a href="" class="navlink">Produit</a>
+                <a href="" class="navlink">Contact</a>
+                <button class="boutton">Voir les offres</button>
+            </div>
+            
+        </div>
 
     </header>
 
