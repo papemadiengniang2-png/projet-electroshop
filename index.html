@@ -6,78 +6,185 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Electroshop</title>
     <style>
-    /* Header */
-    *{
-        margin: 0;
-        padding: 0;
-        box-sizing:border-box ;
-    }
-    .entete{
-       
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        padding: 10px 80px;
-        box-shadow: 0 2px 0 rgb(235, 231, 231);
-    }
-    .partielogo{
-      
-        display: flex;
-        align-items: center;
-        gap: 20px;
-    }
-    .logo{
-        width: 70px;
-        height: 70px;
-        border-radius: 15px;
-        background-color: black;
-        color: white;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        font-size: 20px;
-        font-weight: bold;
-        font-family: Arial;
-    }
-    .paragraphe{
-        font-size: 14px;
-        font-weight: 500;
-        color: grey;
-        font-family: Arial;
-    }
-.titrelogo{
-    font-family: Arial;
+        /* Header */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-}
-.menu{
-   display: flex;
-    gap: 20px;
-    align-items: center;
-}
-.navlink{
-    text-decoration: none;
-    font-size: 18px;
-    font-family: arial;
-    color: black;
-}
-.boutton{
-    background-color: black;
-    color: white;
-    padding: 10px 25px;
-    border-radius: 15px;
-    cursor: pointer;
-}
-    /* Banniere */
-    /* Categorie text */
-    /* Categorie content */
+        .entete {
 
-    /* Produit Populaire text */
-    /* Produit Populaire content */
-    /* Pourquoi Acheter chez nous text */
-    /* Pourquoi Acheter chez nous Content */
-    /* Contact text */
-    /* Contact Content */
-</style>
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 80px;
+            box-shadow: 0 2px 0 rgb(235, 231, 231);
+        }
+
+        .partielogo {
+
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 15px;
+            background-color: black;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 15px;
+            font-weight: bold;
+            font-family: Arial;
+        }
+
+        .paragraphe {
+            font-size: 14px;
+            font-weight: 500;
+            color: grey;
+            font-family: Arial;
+        }
+
+        .titrelogo {
+            font-family: Arial;
+
+        }
+
+        .menu {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .navlink {
+            text-decoration: none;
+            font-size: 18px;
+            font-family: arial;
+            color: black;
+        }
+
+        .boutton {
+            background-color: black;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 15px;
+            cursor: pointer;
+        }
+
+        /* Banniere */
+        .contentext{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0 90px;
+            gap: 95px;
+        }
+        .contentext1{
+            width: 43%;
+            height: 370px;
+            margin-top: 30px;
+            border-radius: 12px;
+         
+            padding: 4px 8px;
+            background-color: aliceblue;
+           
+        }
+        .contentext2{
+         width: 43%;
+          
+        }
+        .titretext{
+            font-size: 35px;
+            font-weight: bold;
+        }
+        .btnacheter{
+            background-color: black;
+            padding: 4px;
+            height: 25px;
+            color: white;
+            border: 2px solid black;
+              border-radius: 8px;
+        }
+        .btnexplorer{
+              background-color: white;
+            padding: 4px;
+            height: 25px;
+            border: 2px solid white;
+             border-radius: 8px;
+             margin-left: 10px;
+        }
+        .image{
+            height: 150px;
+            width: 348px;
+            border-radius: 16px;
+        }
+        .imagee{
+            width: 200px;
+        }
+        .rect{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .rectcontent{
+            width: 48%;
+            height: 50px;
+            border: 2px solid whitesmoke;
+            border-radius: 8px;
+            padding: 4px;
+          background-color: whitesmoke;
+        }
+        .titretext2{
+            font-size: 20px;
+            font-weight: bold;
+        }
+        /* Categorie text */
+        .categorie{
+            padding: 0 90px;
+        }
+        /* Categorie content */
+        .categoriecontent{
+            display: flex;
+            padding: 0 90px;
+            gap: 10px;
+          
+        }
+        .catrect{
+            width: 30%;
+            height: 200px;
+            background-color: whitesmoke;
+            border-radius: 12px;
+            padding: 4px;
+        }
+        .imag{
+            width: 185px;
+            height: 120px;
+            border-radius: 8px;
+        }
+        .btn3{
+         
+            background-color: aliceblue ;
+            border-radius: 6px;
+            border: none;
+            padding: 2px 4px;
+        }
+        .micro{
+            font-weight: bold;
+
+        }
+
+        /* Produit Populaire text */
+        /* Produit Populaire content */
+        /* Pourquoi Acheter chez nous text */
+        /* Pourquoi Acheter chez nous Content */
+        /* Contact text */
+        /* Contact Content */
+    </style>
 </head>
 
 
@@ -89,11 +196,11 @@
             <div class="partielogo">
                 <div class="logo">ES</div>
                 <div class="titrelogo">
-                    <h2>Electroshop <br>
+                    <h4>Electroshop <br>
                         <span class="paragraphe"> électroménager fiable et accessible</span>
 
-                    </h2>
-                  
+                    </h4>
+
                 </div>
 
             </div>
@@ -104,23 +211,87 @@
                 <a href="" class="navlink">Contact</a>
                 <button class="boutton">Voir les offres</button>
             </div>
-            
+
         </div>
 
     </header>
 
     <!-- Banniere -->
     <section>
+        <div class="contentext">
+            <div class="contentext2">
+                <div class="titretext">Equipez votre maison avec un électroménager moderne.</div>
+                <div>Découvrez une selection de produits essentiels: refrigérateurs,machines à
+                    laver,micro_onndes,aspirateurs et petits appareils__au meilleur rapport quantité/prix</div>
+                <div>
+                    <button class="btnacheter">Acheter maintenant</button>
+                    <button class="btnexplorer">Explorez les catégories</button>
+                </div>
+            </div>
+            <div  class="contentext1">
+                <div><button  class="btnacheter">Promo de la semaine</button></div>
+                <div class="imagee"><img src="images/images3.jfif" alt="" class="image"></div>
+                <div class="titretext2">Pack cuisine essentiel</div>
+                <div> Micro_ondes +Blender +Bouilaire __parfait pour demarrer ou equiper un studio</div>
+                <div class="rect"> 
+                    <div class="rectcontent"> 
+                     <span class="titretext2">-20%</span> <br>
+                     <span>Sur le pack</span>
+                    </div>
+                    <div class="rectcontent"> 
+                     <span class="titretext2">48H</span> <br>
+                     <span>livraison gratuite</span>
+                    </div>
+                    <div class="rectcontent"> 
+                     <span class="titretext2">1 an</span> <br>
+                     <span>gratuite</span>
+                    </div>
+                    <div class="rectcontent"> 
+                     <span class="titretext2">Support</span> <br>
+                     <span>7J/7</span>
+                    </div>
+                </div>
+            </div>
+        </div>
 
     </section>
 
     <!-- categorie text -->
     <section>
+        <div class="categorie">
+            <div class="titretext">Catégorie</div>
+            <div>Choisissez rapidement ce dont vous avez besoin. Produits pensés pour le confort et l'efficacité.</div>
+        </div>
 
     </section>
     <!-- categorie content -->
     <section>
-
+         <div class="categoriecontent">
+            <div class="catrect">
+                <div><img src="images/images2.jfif" alt="" class="imag"></div>
+                <div><button class="btn3">Cuisine</button></div>
+                <div class="micro">Micro ondes & Mixeurs</div>
+                <div>Pour cuisiner vite et bien</div>
+            </div>
+            <div class="catrect">
+                <div><img src="images/images3.jfif" alt="" class="imag"></div>
+                <div><button class="btn3">Froid</button></div>
+                <div class="micro">Réfrigérateurs</div>
+                <div>Economie d'energie</div>
+            </div>
+            <div class="catrect">
+                <div><img src="images/images4.jfif" alt="" class="imag"></div>
+                <div><button class="btn3">Entretien</button></div>
+                <div class="micro">Lave-linge</div>
+                <div>Silencieux & robustes</div>
+            </div>
+            <div class="catrect">
+                <div><img src="images/images5.jfif" alt="" class="imag"></div>
+                <div><button class="btn3">Maison</button></div>
+                <div class="micro">Aspirateurs</div>
+                <div>Nettoyage facile</div>
+            </div>
+         </div>
     </section>
 
 
